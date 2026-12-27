@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "images": 2989,
+    "ie_labels": 2989,
+    "ocr_labels": 2989
+  },
+  "invalid_json": [],
+  "bad_images": [],
+  "missing_pairs": {
+    "ie_labels": [],
+    "ocr_labels": []
+  }
+}

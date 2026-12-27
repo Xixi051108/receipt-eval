@@ -1,0 +1,61 @@
+{"id": "cv_zh_1001", "field": "items[0].quantity", "old": "0.36", "ocr": {"value": "0.365", "ocr_tokens": [15, 16], "visual_check": "核对/confirmed.json"}}
+{"id": "cv_zh_1001", "field": "items[1].quantity", "old": "0.86", "ocr": {"value": "0.846", "ocr_tokens": [18, 19], "visual_check": "核对/confirmed.json"}}
+{"id": "cv_zh_1001", "field": "items[1].amount", "old": "3.41", "ocr": {"value": "3.40", "ocr_tokens": [18, 19, 20], "visual_check": "核对/confirmed.json"}}
+{"id": "cv_zh_1007", "field": "items[0].quantity", "old": "0.91", "ocr": {"value": "0.9139", "ocr_tokens": [8, 9]}}
+{"id": "cv_zh_1007", "field": "items[0].amount", "old": "10.88", "ocr": {"value": "10.93", "ocr_tokens": [8, 11]}}
+{"id": "cv_zh_1007", "field": "items[1].quantity", "old": "0.46", "ocr": {"value": "0.4580", "ocr_tokens": [12, 13]}}
+{"id": "cv_zh_1007", "field": "items[1].amount", "old": "7.34", "ocr": {"value": "7.31", "ocr_tokens": [12, 15]}}
+{"id": "cv_zh_1013", "field": "items[1].quantity", "old": "0.33", "ocr": {"value": "0.326", "ocr_tokens": [18, 20]}}
+{"id": "cv_zh_1013", "field": "items[1].amount", "old": "0.91", "ocr": {"value": "0.90", "ocr_tokens": [18, 21]}}
+{"id": "cv_zh_1022", "field": "items[0].quantity", "old": "0.19", "ocr": {"value": "0.192", "ocr_tokens": [12, 14], "visual_check": "核对/confirmed.json"}}
+{"id": "cv_zh_1022", "field": "items[0].amount", "old": "1.78", "ocr": {"value": "1.80", "ocr_tokens": [12, 14, 15], "visual_check": "核对/confirmed.json"}}
+{"id": "cv_zh_1022", "field": "items[1].quantity", "old": "1.76", "ocr": {"value": "1.757", "ocr_tokens": [16, 18], "visual_check": "核对/confirmed.json"}}
+{"id": "cv_zh_1022", "field": "items[1].amount", "old": "5.21", "ocr": {"value": "5.20", "ocr_tokens": [16, 18, 19], "visual_check": "核对/confirmed.json"}}
+{"id": "cv_zh_1022", "field": "items[2].quantity", "old": "0.58", "ocr": {"value": "0.578", "ocr_tokens": [20, 22], "visual_check": "核对/confirmed.json"}}
+{"id": "cv_zh_1022", "field": "items[2].amount", "old": "2.31", "ocr": {"value": "2.30", "ocr_tokens": [20, 22, 23], "visual_check": "核对/confirmed.json"}}
+{"id": "cv_zh_1025", "field": "items[2].quantity", "old": "0.62", "ocr": {"value": "0.618", "ocr_tokens": [21, 23], "visual_check": "核对/confirmed.json"}}
+{"id": "cv_zh_1029", "field": "items[0].amount", "old": "2.69", "ocr": {"value": "2.70", "ocr_tokens": [12, 15]}}
+{"id": "cv_zh_1029", "field": "items[1].amount", "old": "5.23", "ocr": {"value": "5.20", "ocr_tokens": [16, 19]}}
+{"id": "cv_zh_1039", "field": "items[0].amount", "old": "1.03", "ocr": {"value": "1.05", "ocr_tokens": [11, 15]}}
+{"id": "cv_zh_1039", "field": "items[1].amount", "old": "1.32", "ocr": {"value": "1.30", "ocr_tokens": [16, 19]}}
+{"id": "cv_zh_1039", "field": "items[2].amount", "old": "1.67", "ocr": {"value": "1.70", "ocr_tokens": [20, 23]}}
+{"id": "cv_zh_1039", "field": "items[3].amount", "old": "1.51", "ocr": {"value": "1.50", "ocr_tokens": [24, 27]}}
+{"id": "cv_zh_1092", "field": "items[0].amount", "old": "6.32", "ocr": {"value": "6.30", "ocr_tokens": [20, 24]}}
+{"id": "cv_zh_1095", "field": "items[0].amount", "old": "7.84", "ocr": {"value": "7.80", "ocr_tokens": [20, 23]}}
+{"id": "cv_zh_1096", "field": "items[0].amount", "old": "1.91", "ocr": {"value": "1.90", "ocr_tokens": [20, 23]}}
+{"id": "cv_zh_1098", "field": "items[0].amount", "old": "3.39", "ocr": {"value": "3.40", "ocr_tokens": [34, 37]}}
+{"id": "cv_zh_1098", "field": "items[1].amount", "old": "5.38", "ocr": {"value": "5.40", "ocr_tokens": [38, 41]}}
+{"id": "cv_zh_1098", "field": "items[2].amount", "old": "1.62", "ocr": {"value": "1.60", "ocr_tokens": [42, 45]}}
+{"id": "cv_zh_1100", "field": "items[0].amount", "old": "5.57", "ocr": {"value": "5.60", "ocr_tokens": [20, 24]}}
+{"id": "cv_zh_1100", "field": "items[1].amount", "old": "13.09", "ocr": {"value": "13.00", "ocr_tokens": [25, 29]}}
+{"id": "cv_zh_1100", "field": "items[2].amount", "old": "1.19", "ocr": {"value": "1.20", "ocr_tokens": [30, 34]}}
+{"id": "cv_zh_1100", "field": "items[3].amount", "old": "4.95", "ocr": {"value": "5.00", "ocr_tokens": [35, 38]}}
+{"id": "cv_zh_1106", "field": "items[0].amount", "old": "11.94", "ocr": {"value": "11.90", "ocr_tokens": [20, 23]}}
+{"id": "cv_zh_1106", "field": "items[1].amount", "old": "11.62", "ocr": {"value": "11.60", "ocr_tokens": [24, 27]}}
+{"id": "cv_zh_1110", "field": "items[1].amount", "old": "4.11", "ocr": {"value": "4.10", "ocr_tokens": [15, 19]}}
+{"id": "cv_zh_1110", "field": "items[2].amount", "old": "1.71", "ocr": {"value": "1.70", "ocr_tokens": [20, 24]}}
+{"id": "cv_zh_1110", "field": "items[3].amount", "old": "4.59", "ocr": {"value": "4.60", "ocr_tokens": [25, 29]}}
+{"id": "cv_zh_1118", "field": "items[0].amount", "old": "2.92", "ocr": {"value": "2.90", "ocr_tokens": [10, 14]}}
+{"id": "cv_zh_1118", "field": "items[1].amount", "old": "1.88", "ocr": {"value": "1.90", "ocr_tokens": [15, 19]}}
+{"id": "cv_zh_1118", "field": "items[2].amount", "old": "1.59", "ocr": {"value": "1.60", "ocr_tokens": [20, 24]}}
+{"id": "cv_zh_1118", "field": "items[3].amount", "old": "6.09", "ocr": {"value": "6.10", "ocr_tokens": [25, 29]}}
+{"id": "cv_zh_1118", "field": "items[4].amount", "old": "6.68", "ocr": {"value": "6.70", "ocr_tokens": [30, 34]}}
+{"id": "cv_zh_1118", "field": "items[5].amount", "old": "1.51", "ocr": {"value": "1.50", "ocr_tokens": [35, 40]}}
+{"id": "cv_zh_1118", "field": "items[6].amount", "old": "12.65", "ocr": {"value": "12.60", "ocr_tokens": [41, 45]}}
+{"id": "cv_zh_1118", "field": "items[7].amount", "old": "2.59", "ocr": {"value": "2.60", "ocr_tokens": [46, 50]}}
+{"id": "cv_zh_1122", "field": "items[0].amount", "old": "5.21", "ocr": {"value": "5.20", "ocr_tokens": [9, 13]}}
+{"id": "cv_zh_1122", "field": "items[1].amount", "old": "2.69", "ocr": {"value": "2.70", "ocr_tokens": [14, 18]}}
+{"id": "cv_zh_1122", "field": "items[3].amount", "old": "0.84", "ocr": {"value": "0.80", "ocr_tokens": [23, 27]}}
+{"id": "cv_zh_1122", "field": "items[6].amount", "old": "9.96", "ocr": {"value": "10.00", "ocr_tokens": [38, 42]}}
+{"id": "cv_zh_1125", "field": "items[2].amount", "old": "2.31", "ocr": {"value": "2.30", "ocr_tokens": [20, 24]}}
+{"id": "cv_zh_1125", "field": "items[3].amount", "old": "1.81", "ocr": {"value": "1.80", "ocr_tokens": [25, 29]}}
+{"id": "cv_zh_1125", "field": "items[4].amount", "old": "1.19", "ocr": {"value": "1.20", "ocr_tokens": [30, 34]}}
+{"id": "cv_zh_1127", "field": "items[1].amount", "old": "5.52", "ocr": {"value": "5.50", "ocr_tokens": [16, 20]}}
+{"id": "cv_zh_1127", "field": "items[2].amount", "old": "4.59", "ocr": {"value": "4.60", "ocr_tokens": [21, 25]}}
+{"id": "cv_zh_1128", "field": "items[0].amount", "old": "8.01", "ocr": {"value": "8.00", "ocr_tokens": [9, 13]}}
+{"id": "cv_zh_1128", "field": "items[4].amount", "old": "4.17", "ocr": {"value": "4.20", "ocr_tokens": [29, 33]}}
+{"id": "cv_zh_1130", "field": "items[0].amount", "old": "3.11", "ocr": {"value": "3.10", "ocr_tokens": [10, 14]}}
+{"id": "cv_zh_1130", "field": "items[2].amount", "old": "2.31", "ocr": {"value": "2.30", "ocr_tokens": [20, 24]}}
+{"id": "cv_zh_1178", "field": "items[2].quantity", "old": "0.35", "ocr": {"value": "0.351", "ocr_tokens": [24, 28]}}
+{"id": "cv_zh_1178", "field": "items[2].amount", "old": "4.89", "ocr": {"value": "4.90", "ocr_tokens": [24, 29]}}
+{"id": "cv_zh_1391", "field": "date", "old": "2020-03-14", "ocr": {"value": "2022-03-14", "ocr_tokens": [3]}}

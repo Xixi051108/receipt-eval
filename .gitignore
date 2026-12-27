@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+代码/private/
+代码/data/real/
+代码/runs/
+代码/cache/
+代码/models/
+build/
+node_modules/
+*.zip
+.playwright-cli/
+.DS_Store

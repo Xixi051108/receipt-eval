@@ -1,0 +1,10 @@
+{
+  "harness": "ReceiptEval-1.0",
+  "model": "Qwen3VL-8B",
+  "code_sha256": "ea734c256681fc04f3f02b70c0a0edb4d98b755687664646826139d3ea4abcd1",
+  "manifest_sha256": "c3e38e097550405e0a6ed35755217e4a32ba09b1f35e07f400c067cad3bb7378",
+  "prompt_sha256": "056a059e78b9dbb9dd5eefbb42b1ea0637124cdea4370001d3c017b75d779c89",
+  "temperature": 0,
+  "max_tokens": 4096,
+  "created_at": "2026-12-23T14:18:31.736740+00:00"
+}

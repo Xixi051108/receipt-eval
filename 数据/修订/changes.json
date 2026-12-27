@@ -1,0 +1,122 @@
+[
+  {
+    "sample_id": "cv_zh_1001",
+    "field": "items[0].quantity",
+    "old": "0.36",
+    "new": "0.365",
+    "basis": "source image visual check plus original OCR transcription",
+    "reviewer": "Codex visual inspection; requires group review",
+    "image": "images/zh_1001.jpg",
+    "ocr_label": "ocr_labels/zh_1001.json"
+  },
+  {
+    "sample_id": "cv_zh_1001",
+    "field": "items[0].amount",
+    "old": null,
+    "new": "2.30",
+    "basis": "source image visual check plus original OCR transcription",
+    "reviewer": "Codex visual inspection; requires group review",
+    "image": "images/zh_1001.jpg",
+    "ocr_label": "ocr_labels/zh_1001.json"
+  },
+  {
+    "sample_id": "cv_zh_1001",
+    "field": "items[1].quantity",
+    "old": "0.86",
+    "new": "0.846",
+    "basis": "source image visual check plus original OCR transcription",
+    "reviewer": "Codex visual inspection; requires group review",
+    "image": "images/zh_1001.jpg",
+    "ocr_label": "ocr_labels/zh_1001.json"
+  },
+  {
+    "sample_id": "cv_zh_1001",
+    "field": "items[1].amount",
+    "old": null,
+    "new": "3.40",
+    "basis": "source image visual check plus original OCR transcription",
+    "reviewer": "Codex visual inspection; requires group review",
+    "image": "images/zh_1001.jpg",
+    "ocr_label": "ocr_labels/zh_1001.json"
+  },
+  {
+    "sample_id": "cv_zh_1022",
+    "field": "items[0].quantity",
+    "old": "0.19",
+    "new": "0.192",
+    "basis": "source image visual check plus original OCR transcription",
+    "reviewer": "Codex visual inspection; requires group review",
+    "image": "images/zh_1022.jpg",
+    "ocr_label": "ocr_labels/zh_1022.json"
+  },
+  {
+    "sample_id": "cv_zh_1022",
+    "field": "items[0].amount",
+    "old": null,
+    "new": "1.80",
+    "basis": "source image visual check plus original OCR transcription",
+    "reviewer": "Codex visual inspection; requires group review",
+    "image": "images/zh_1022.jpg",
+    "ocr_label": "ocr_labels/zh_1022.json"
+  },
+  {
+    "sample_id": "cv_zh_1022",
+    "field": "items[1].quantity",
+    "old": "1.76",
+    "new": "1.757",
+    "basis": "source image visual check plus original OCR transcription",
+    "reviewer": "Codex visual inspection; requires group review",
+    "image": "images/zh_1022.jpg",
+    "ocr_label": "ocr_labels/zh_1022.json"
+  },
+  {
+    "sample_id": "cv_zh_1022",
+    "field": "items[1].amount",
+    "old": null,
+    "new": "5.20",
+    "basis": "source image visual check plus original OCR transcription",
+    "reviewer": "Codex visual inspection; requires group review",
+    "image": "images/zh_1022.jpg",
+    "ocr_label": "ocr_labels/zh_1022.json"
+  },
+  {
+    "sample_id": "cv_zh_1022",
+    "field": "items[2].quantity",
+    "old": "0.58",
+    "new": "0.578",
+    "basis": "source image visual check plus original OCR transcription",
+    "reviewer": "Codex visual inspection; requires group review",
+    "image": "images/zh_1022.jpg",
+    "ocr_label": "ocr_labels/zh_1022.json"
+  },
+  {
+    "sample_id": "cv_zh_1022",
+    "field": "items[2].amount",
+    "old": null,
+    "new": "2.30",
+    "basis": "source image visual check plus original OCR transcription",
+    "reviewer": "Codex visual inspection; requires group review",
+    "image": "images/zh_1022.jpg",
+    "ocr_label": "ocr_labels/zh_1022.json"
+  },
+  {
+    "sample_id": "cv_zh_1025",
+    "field": "items[2].quantity",
+    "old": "0.62",
+    "new": "0.618",
+    "basis": "source image visual check plus original OCR transcription",
+    "reviewer": "Codex visual inspection; requires group review",
+    "image": "images/zh_1025.jpg",
+    "ocr_label": "ocr_labels/zh_1025.json"
+  },
+  {
+    "sample_id": "cv_zh_1025",
+    "field": "items[2].amount",
+    "old": null,
+    "new": "1.10",
+    "basis": "source image visual check plus original OCR transcription",
+    "reviewer": "Codex visual inspection; requires group review",
+    "image": "images/zh_1025.jpg",
+    "ocr_label": "ocr_labels/zh_1025.json"
+  }
+]

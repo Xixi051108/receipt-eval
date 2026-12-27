@@ -1,0 +1,7 @@
+﻿sample_id,item,source_ie_quantity,visible_quantity,source_price,derived_amount,visible_amount,vlm_quantity,vlm_amount,review
+cv_zh_1001,韭菜,0.36,0.365,6.40,2.30,2.30,0.365,2.30,manual visual check by Codex; matched source OCR transcription; not dual human review
+cv_zh_1001,嫩豆腐,0.86,0.846,3.96,3.41,3.40,0.846,3.40,manual visual check by Codex; matched source OCR transcription; not dual human review
+cv_zh_1022,红皮,0.19,0.192,9.36,1.78,1.80,0.192,1.80,manual visual check by Codex; matched source OCR transcription; not dual human review
+cv_zh_1022,茴子白,1.76,1.757,2.96,5.21,5.20,1.757,5.20,manual visual check by Codex; matched source OCR transcription; not dual human review
+cv_zh_1022,豆腐1,0.58,0.578,3.98,2.31,2.30,0.578,2.30,manual visual check by Codex; matched source OCR transcription; not dual human review
+cv_zh_1025,新甘兰(特价),0.62,0.618,1.78,1.10,1.10,0.618,1.10,manual visual check by Codex; matched source OCR transcription; not dual human review

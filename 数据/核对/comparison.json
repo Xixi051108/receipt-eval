@@ -1,0 +1,219 @@
+{
+  "new_inference": false,
+  "conversion": {
+    "manifest.jsonl": {
+      "current_n": 935,
+      "rebuilt_n": 935,
+      "missing_ids": [],
+      "new_ids": [],
+      "different_rows": [],
+      "identical_rows": 935
+    },
+    "manifest_adjusted.jsonl": {
+      "current_n": 357,
+      "rebuilt_n": 357,
+      "missing_ids": [],
+      "new_ids": [],
+      "different_rows": [],
+      "identical_rows": 357
+    }
+  },
+  "image_comparison": {
+    "n": 300,
+    "missing": [],
+    "different_images": [],
+    "different_manifest_rows": [],
+    "identical_images": 300
+  },
+  "examples": [
+    {
+      "sample_id": "cv_zh_1001",
+      "original_ie": {
+        "date": "2021-10-25",
+        "total": "5.70",
+        "company": "姚家超市",
+        "tax": "",
+        "items": [
+          {
+            "name": "韭菜",
+            "price": "6.40",
+            "cnt": "0.36"
+          },
+          {
+            "name": "嫩豆腐",
+            "price": "3.96",
+            "cnt": "0.86"
+          }
+        ]
+      },
+      "original_ocr_numbers": [
+        "6.4*0.365",
+        "2.30",
+        "3.96*0.846",
+        "3.40",
+        "5.70",
+        "0.01",
+        "5.69",
+        "5.70",
+        "5.70"
+      ],
+      "converted_receipt": {
+        "merchant": "姚家超市",
+        "date": "2021-10-25",
+        "currency": "CNY",
+        "total": "5.70",
+        "items_complete": true,
+        "adjustments_complete": true,
+        "items": [
+          {
+            "name": "韭菜",
+            "quantity": "0.36",
+            "unit_price": "6.40",
+            "amount": "2.30"
+          },
+          {
+            "name": "嫩豆腐",
+            "quantity": "0.86",
+            "unit_price": "3.96",
+            "amount": "3.41"
+          }
+        ],
+        "adjustments": []
+      }
+    }
+  ],
+  "scores_with_rebuilt_truth": {
+    "A": {
+      "unchanged": true,
+      "n": 300,
+      "total_accuracy": 0.113333,
+      "strict_complete_success": 0.0,
+      "errors": 0
+    },
+    "B": {
+      "unchanged": true,
+      "n": 300,
+      "total_accuracy": 0.91,
+      "strict_complete_success": 0.003333,
+      "errors": 26
+    },
+    "C": {
+      "unchanged": true,
+      "n": 300,
+      "total_accuracy": 0.91,
+      "strict_complete_success": 0.003333,
+      "errors": 26
+    }
+  },
+  "truth_rule_conflicts": [
+    "cv_zh_1007",
+    "cv_zh_1029",
+    "cv_zh_1039",
+    "cv_zh_1092",
+    "cv_zh_1128",
+    "cv_zh_1130",
+    "cv_zh_1155",
+    "cv_zh_1156",
+    "cv_zh_1158",
+    "cv_zh_1163",
+    "cv_zh_1165",
+    "cv_zh_1175",
+    "cv_zh_1178",
+    "cv_zh_1181",
+    "cv_zh_1192",
+    "cv_zh_1193",
+    "cv_zh_1196"
+  ],
+  "derived_line_amounts": 609,
+  "original_chinese_item_fields": {
+    "name": 4838,
+    "price": 4838,
+    "cnt": 4838
+  },
+  "quantity_discrepancy_candidates": [
+    {
+      "sample_id": "cv_zh_1001",
+      "name": "韭菜",
+      "ie_price": "6.40",
+      "ie_quantity": "0.36",
+      "ocr_expression": "6.4*0.365"
+    },
+    {
+      "sample_id": "cv_zh_1001",
+      "name": "嫩豆腐",
+      "ie_price": "3.96",
+      "ie_quantity": "0.86",
+      "ocr_expression": "3.96*0.846"
+    },
+    {
+      "sample_id": "cv_zh_1022",
+      "name": "红皮",
+      "ie_price": "9.36",
+      "ie_quantity": "0.19",
+      "ocr_expression": "9.36*0.192"
+    },
+    {
+      "sample_id": "cv_zh_1022",
+      "name": "茴子白",
+      "ie_price": "2.96",
+      "ie_quantity": "1.76",
+      "ocr_expression": "2.96*1.757"
+    },
+    {
+      "sample_id": "cv_zh_1022",
+      "name": "豆腐1",
+      "ie_price": "3.98",
+      "ie_quantity": "0.58",
+      "ocr_expression": "3.98*0.578"
+    },
+    {
+      "sample_id": "cv_zh_1025",
+      "name": "新甘兰(特价)",
+      "ie_price": "1.78",
+      "ie_quantity": "0.62",
+      "ocr_expression": "1.78*0.618"
+    },
+    {
+      "sample_id": "cv_zh_1228",
+      "name": "百事可乐高罐330ML",
+      "ie_price": "3.00",
+      "ie_quantity": "2.00",
+      "ocr_expression": "3*2.80"
+    },
+    {
+      "sample_id": "cv_zh_1258",
+      "name": "鲜在墨西哥肉卷140g",
+      "ie_price": "5.00",
+      "ie_quantity": "1.00",
+      "ocr_expression": "5*2.80"
+    },
+    {
+      "sample_id": "cv_zh_1272",
+      "name": "旺友口水鸡香辣味25g",
+      "ie_price": "1.00",
+      "ie_quantity": "1.00",
+      "ocr_expression": "1*2.50"
+    },
+    {
+      "sample_id": "cv_zh_1391",
+      "name": "豫竹红烧牛肉面65g",
+      "ie_price": "1.00",
+      "ie_quantity": "2.00",
+      "ocr_expression": "1*8.90"
+    },
+    {
+      "sample_id": "cv_zh_1471",
+      "name": "劲仔小鱼酱汁味12g",
+      "ie_price": "1.00",
+      "ie_quantity": "1.00",
+      "ocr_expression": "1*9.90"
+    },
+    {
+      "sample_id": "cv_zh_1476",
+      "name": "葱伴侣豆瓣酱150g",
+      "ie_price": "2.00",
+      "ie_quantity": "1.00",
+      "ocr_expression": "2 * 3.00"
+    }
+  ]
+}

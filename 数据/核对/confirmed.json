@@ -1,0 +1,81 @@
+{
+  "reviewed_images": 3,
+  "reviewed_items": 6,
+  "quantity_precision_counts": {
+    "2": 4838
+  },
+  "items": [
+    {
+      "sample_id": "cv_zh_1001",
+      "item": "韭菜",
+      "source_ie_quantity": "0.36",
+      "visible_quantity": "0.365",
+      "source_price": "6.40",
+      "derived_amount": "2.30",
+      "visible_amount": "2.30",
+      "vlm_quantity": "0.365",
+      "vlm_amount": "2.30",
+      "review": "manual visual check by Codex; matched source OCR transcription; not dual human review"
+    },
+    {
+      "sample_id": "cv_zh_1001",
+      "item": "嫩豆腐",
+      "source_ie_quantity": "0.86",
+      "visible_quantity": "0.846",
+      "source_price": "3.96",
+      "derived_amount": "3.41",
+      "visible_amount": "3.40",
+      "vlm_quantity": "0.846",
+      "vlm_amount": "3.40",
+      "review": "manual visual check by Codex; matched source OCR transcription; not dual human review"
+    },
+    {
+      "sample_id": "cv_zh_1022",
+      "item": "红皮",
+      "source_ie_quantity": "0.19",
+      "visible_quantity": "0.192",
+      "source_price": "9.36",
+      "derived_amount": "1.78",
+      "visible_amount": "1.80",
+      "vlm_quantity": "0.192",
+      "vlm_amount": "1.80",
+      "review": "manual visual check by Codex; matched source OCR transcription; not dual human review"
+    },
+    {
+      "sample_id": "cv_zh_1022",
+      "item": "茴子白",
+      "source_ie_quantity": "1.76",
+      "visible_quantity": "1.757",
+      "source_price": "2.96",
+      "derived_amount": "5.21",
+      "visible_amount": "5.20",
+      "vlm_quantity": "1.757",
+      "vlm_amount": "5.20",
+      "review": "manual visual check by Codex; matched source OCR transcription; not dual human review"
+    },
+    {
+      "sample_id": "cv_zh_1022",
+      "item": "豆腐1",
+      "source_ie_quantity": "0.58",
+      "visible_quantity": "0.578",
+      "source_price": "3.98",
+      "derived_amount": "2.31",
+      "visible_amount": "2.30",
+      "vlm_quantity": "0.578",
+      "vlm_amount": "2.30",
+      "review": "manual visual check by Codex; matched source OCR transcription; not dual human review"
+    },
+    {
+      "sample_id": "cv_zh_1025",
+      "item": "新甘兰(特价)",
+      "source_ie_quantity": "0.62",
+      "visible_quantity": "0.618",
+      "source_price": "1.78",
+      "derived_amount": "1.10",
+      "visible_amount": "1.10",
+      "vlm_quantity": "0.618",
+      "vlm_amount": "1.10",
+      "review": "manual visual check by Codex; matched source OCR transcription; not dual human review"
+    }
+  ]
+}
